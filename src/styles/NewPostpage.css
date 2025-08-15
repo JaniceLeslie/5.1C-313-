@@ -1,0 +1,109 @@
+.wrapper {
+  max-width: 820px;
+  margin: 24px auto 72px;
+  padding: 0 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111;
+}
+
+.bar {
+  background: #e6e6e6;
+  border: 1px solid #cfcfcf;
+  padding: 8px 12px;
+}
+.bar-title {
+  font-weight: 700;
+}
+.bar-sub {
+  font-weight: 700;
+  margin-top: 16px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 12px 0 8px;
+}
+.row-label {
+  font-weight: 600;
+}
+.radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.helper {
+  background: #f6f6f6;
+  border: 1px solid #e2e2e2;
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #333;
+}
+.helper-red {
+  color: #c42828;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.form {
+  margin-top: 10px;
+}
+.field {
+  display: block;
+  margin: 14px 0;
+}
+.field-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  border: 1px solid #222;
+  background: #fff;
+  outline: none;
+  box-sizing: border-box;
+  padding: 8px;
+  font-size: 14px;
+  color: #111;
+}
+
+.input {
+  height: 34px;
+}
+.textarea {
+  resize: vertical;
+  min-height: 180px;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: #9b9b9b;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.post {
+  width: 120px;
+  background: #9f9f9f;
+  color: #000;
+  border: none;
+  padding: 10px 0;
+  font-weight: 700;
+  cursor: pointer;
+}
+.post:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
